@@ -1,0 +1,9 @@
+[financial-control-train] trial1 / H1 start
+[service-ticket-resolution-train] trial1 / H1 start
+[coverage-review-train] trial1 / H1 start
+[orch] financial-control-train child exit=0 outLen=739 errLen=1506 args=--mode baseline --tag t1 --max-turns 110 --max-usd 3
+[financial-control-train] t1 mean=1
+[orch] financial-control-train child exit=0 outLen=747 errLen=2807 args=--mode reflection --tag t2 --buffer runs/financial-control-train/reflections.md --max-turns 110 --max-usd 3
+[financial-control-train] t2 mean=0.625 (reflexion)
+[orch] financial-control-train child exit=0 outLen=751 errLen=5878 args=--mode skill --tag h1 --max-turns 110 --max-usd 3
+[financial-control-train] h1 mean=1

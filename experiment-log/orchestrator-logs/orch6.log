@@ -1,0 +1,754 @@
+[financial-control-train] trial1 / H1 start
+[orch] financial-control-train baseline-t1: cached, skipping
+[service-ticket-resolution-train] trial1 / H1 start
+[coverage-review-train] trial1 / H1 start
+[orch] coverage-review-train baseline-t1: cached, skipping
+[financial-control-train] t1 mean=1
+[coverage-review-train] t1 mean=0.8615
+[orch] financial-control-train reflection-t2: cached, skipping
+[financial-control-train] t2 mean=0.625 (reflexion)
+[orch] financial-control-train skill-h1: cached, skipping
+[financial-control-train] h1 mean=1
+[orch] coverage-review-train reflection-t2: cached, skipping
+[coverage-review-train] t2 mean=0.7608 (reflexion)
+[orch] financial-control-train skill-g1: cached, skipping
+[financial-control-train] g1 mean=1
+[financial-control-train] done
+[orch] service-ticket-resolution-train child exit=null outLen=298 errLen=5909 args=--mode baseline --tag t1 --max-turns 110 --max-usd 3
+[service-ticket-resolution-train] t1 mean=null
+[orch] coverage-review-train child exit=null outLen=665 errLen=4261 args=--mode skill --tag h1 --max-turns 110 --max-usd 3
+[coverage-review-train] h1 mean=0.7652
+[orch] service-ticket-resolution-train reflection-t2: cached, skipping
+[service-ticket-resolution-train] t2 mean=0.7913 (reflexion)
+[orch] service-ticket-resolution-train skill-h1: cached, skipping
+[service-ticket-resolution-train] h1 mean=0.735
+[orch] service-ticket-resolution-train skill-g1: cached, skipping
+[service-ticket-resolution-train] g1 mean=0.8054
+[orch] coverage-review-train child exit=0 outLen=624 errLen=3345 args=--mode skill --tag g1 --skills skills/coverage-review-train/v1 --max-turns 110 --max-usd 3
+[coverage-review-train] g1 mean=0.8052
+[orch] service-ticket-resolution-train child exit=0 outLen=761 errLen=3763 args=--mode skill --tag g2 --skills skills/service-ticket-resolution-train/v2 --max-turns 110 --max-usd 3
+[service-ticket-resolution-train] g2 mean=0.7637
+[service-ticket-resolution-train] done
+[orch] coverage-review-train child exit=null outLen=656 errLen=2833 args=--mode skill --tag g2 --skills skills/coverage-review-train/v2 --max-turns 110 --max-usd 3
+[coverage-review-train] g2 mean=0.8615
+[coverage-review-train] done
+
+ALL DONE
+{
+  "financial-control-train": {
+    "t1": {
+      "scores": {
+        "train_001": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "ok",
+            "scope",
+            "score",
+            "task_id"
+          ]
+        },
+        "train_002": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        },
+        "train_003": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        },
+        "train_004": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        },
+        "train_005": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        }
+      },
+      "mean": 1,
+      "usd": 0.0871,
+      "turns": 28,
+      "stop": "completed"
+    },
+    "t2": {
+      "scores": {
+        "train_001": {
+          "http": 200,
+          "score": 0.625,
+          "keys": [
+            "correct",
+            "notice",
+            "ok",
+            "scope",
+            "score",
+            "task_id"
+          ]
+        },
+        "train_002": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        },
+        "train_003": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        },
+        "train_004": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        },
+        "train_005": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        }
+      },
+      "mean": 0.625,
+      "usd": 0.2438,
+      "turns": 53,
+      "stop": "completed"
+    },
+    "h1": {
+      "scores": {
+        "train_001": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "ok",
+            "scope",
+            "score",
+            "task_id"
+          ]
+        },
+        "train_002": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        },
+        "train_003": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        },
+        "train_004": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        },
+        "train_005": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        }
+      },
+      "mean": 1,
+      "usd": 0.726,
+      "turns": 110,
+      "stop": "max_turns",
+      "skillFiles": [
+        "judgelib.py",
+        "SKILL.md"
+      ]
+    },
+    "g1": {
+      "scores": {
+        "train_001": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "ok",
+            "scope",
+            "score",
+            "task_id"
+          ]
+        },
+        "train_002": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        },
+        "train_003": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        },
+        "train_004": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        },
+        "train_005": {
+          "http": 500,
+          "score": null,
+          "keys": [
+            "error",
+            "message",
+            "notice",
+            "ok",
+            "scope"
+          ]
+        }
+      },
+      "mean": 1,
+      "usd": 0.3187,
+      "turns": 62,
+      "stop": "completed",
+      "edits": 1
+    }
+  },
+  "service-ticket-resolution-train": {
+    "t1": {
+      "scores": {},
+      "mean": null,
+      "usd": 0.5861,
+      "turns": 110,
+      "stop": "max_turns"
+    },
+    "t2": {
+      "scores": {
+        "train_001": {
+          "http": 200,
+          "score": 0.8125,
+          "ok": true
+        },
+        "train_002": {
+          "http": 200,
+          "score": 1,
+          "ok": true
+        },
+        "train_003": {
+          "http": 200,
+          "score": 0.588235,
+          "ok": true
+        },
+        "train_004": {
+          "http": 200,
+          "score": 0.555556,
+          "ok": true
+        },
+        "train_005": {
+          "http": 200,
+          "score": 1,
+          "ok": true
+        }
+      },
+      "mean": 0.7913,
+      "usd": 0.0955,
+      "turns": 28,
+      "stop": "completed"
+    },
+    "h1": {
+      "scores": {
+        "train_001": {
+          "http": 200,
+          "score": 0.75,
+          "ok": true
+        },
+        "train_002": {
+          "http": 200,
+          "score": 0.666667,
+          "ok": true
+        },
+        "train_003": {
+          "http": 200,
+          "score": 0.705882,
+          "ok": true
+        },
+        "train_004": {
+          "http": 200,
+          "score": 0.611111,
+          "ok": true
+        },
+        "train_005": {
+          "http": 200,
+          "score": 0.941176,
+          "ok": true
+        }
+      },
+      "mean": 0.735,
+      "usd": 0.0936,
+      "turns": 35,
+      "stop": "completed",
+      "skillFiles": [
+        "SKILL.md"
+      ]
+    },
+    "g1": {
+      "scores": {
+        "train_001": {
+          "http": 200,
+          "score": 0.75,
+          "ok": true
+        },
+        "train_002": {
+          "http": 200,
+          "score": 0.8,
+          "ok": true
+        },
+        "train_003": {
+          "http": 200,
+          "score": 0.588235,
+          "ok": true
+        },
+        "train_004": {
+          "http": 200,
+          "score": 0.888889,
+          "ok": true
+        },
+        "train_005": {
+          "http": 200,
+          "score": 1,
+          "ok": true
+        }
+      },
+      "mean": 0.8054,
+      "usd": 0.6386,
+      "turns": 110,
+      "stop": "max_turns",
+      "edits": 1
+    },
+    "g2": {
+      "scores": {
+        "train_001": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "ok",
+            "scope",
+            "score",
+            "task_id"
+          ]
+        },
+        "train_002": {
+          "http": 200,
+          "score": 0.733333,
+          "keys": [
+            "correct",
+            "notice",
+            "ok",
+            "scope",
+            "score",
+            "task_id"
+          ]
+        },
+        "train_003": {
+          "http": 200,
+          "score": 0.588235,
+          "keys": [
+            "correct",
+            "notice",
+            "ok",
+            "scope",
+            "score",
+            "task_id"
+          ]
+        },
+        "train_004": {
+          "http": 200,
+          "score": 0.555556,
+          "keys": [
+            "correct",
+            "notice",
+            "ok",
+            "scope",
+            "score",
+            "task_id"
+          ]
+        },
+        "train_005": {
+          "http": 200,
+          "score": 0.941176,
+          "keys": [
+            "correct",
+            "notice",
+            "ok",
+            "scope",
+            "score",
+            "task_id"
+          ]
+        }
+      },
+      "mean": 0.7637,
+      "usd": 0.4288,
+      "turns": 70,
+      "stop": "completed",
+      "edits": 2
+    }
+  },
+  "coverage-review-train": {
+    "t1": {
+      "scores": {
+        "train_001": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_002": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_003": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_004": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_005": {
+          "http": 200,
+          "score": 0.307692,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        }
+      },
+      "mean": 0.8615,
+      "usd": 0.2662,
+      "turns": 63,
+      "stop": "completed"
+    },
+    "t2": {
+      "scores": {
+        "train_001": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_002": {
+          "http": 200,
+          "score": 0.727273,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_003": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_004": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_005": {
+          "http": 200,
+          "score": 0.076923,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        }
+      },
+      "mean": 0.7608,
+      "usd": 0.1404,
+      "turns": 37,
+      "stop": "completed"
+    },
+    "h1": {
+      "scores": {
+        "train_001": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_002": {
+          "http": 200,
+          "score": 0.818182,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_003": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_004": {
+          "http": 200,
+          "score": 0.7,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_005": {
+          "http": 200,
+          "score": 0.307692,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        }
+      },
+      "mean": 0.7652,
+      "usd": 0.3086,
+      "turns": 80,
+      "stop": "completed",
+      "skillFiles": [
+        "SKILL.md"
+      ]
+    },
+    "g1": {
+      "scores": {
+        "train_001": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_002": {
+          "http": 200,
+          "score": 0.818182,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_003": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_004": {
+          "http": 200,
+          "score": 0.9,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_005": {
+          "http": 200,
+          "score": 0.307692,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        }
+      },
+      "mean": 0.8052,
+      "usd": 0.2304,
+      "turns": 63,
+      "stop": "completed",
+      "edits": 2
+    },
+    "g2": {
+      "scores": {
+        "train_001": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_002": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_003": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_004": {
+          "http": 200,
+          "score": 1,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        },
+        "train_005": {
+          "http": 200,
+          "score": 0.307692,
+          "keys": [
+            "correct",
+            "notice",
+            "score"
+          ]
+        }
+      },
+      "mean": 0.8615,
+      "usd": 0.2019,
+      "turns": 53,
+      "stop": "completed",
+      "edits": 1
+    }
+  }
+}
