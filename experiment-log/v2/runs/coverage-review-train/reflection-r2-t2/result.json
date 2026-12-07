@@ -1,0 +1,65 @@
+{
+  "scenario": "coverage-review-train",
+  "mode": "reflection",
+  "tag": "r2-t2",
+  "model": "deepseek-chat",
+  "turns": 45,
+  "usage": {
+    "in": 1896378,
+    "out": 19938,
+    "cacheHit": 1847680
+  },
+  "usd": 0.1644,
+  "stop": "completed",
+  "scores": {
+    "train_001": {
+      "http": 200,
+      "score": 1,
+      "keys": [
+        "correct",
+        "notice",
+        "score"
+      ]
+    },
+    "train_002": {
+      "http": 200,
+      "score": 1,
+      "keys": [
+        "correct",
+        "notice",
+        "score"
+      ]
+    },
+    "train_003": {
+      "http": 200,
+      "score": 1,
+      "keys": [
+        "correct",
+        "notice",
+        "score"
+      ]
+    },
+    "train_004": {
+      "http": 200,
+      "score": 1,
+      "keys": [
+        "correct",
+        "notice",
+        "score"
+      ]
+    },
+    "train_005": {
+      "http": 200,
+      "score": 0.307692,
+      "keys": [
+        "correct",
+        "notice",
+        "score"
+      ]
+    }
+  },
+  "skillFiles": [
+    "SKILL.md"
+  ],
+  "at": "2026-12-05T06:55:22.570Z"
+}

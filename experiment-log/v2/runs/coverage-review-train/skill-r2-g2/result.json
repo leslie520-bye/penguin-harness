@@ -1,0 +1,65 @@
+{
+  "scenario": "coverage-review-train",
+  "mode": "skill",
+  "tag": "r2-g2",
+  "model": "deepseek-chat",
+  "turns": 73,
+  "usage": {
+    "in": 3573963,
+    "out": 24843,
+    "cacheHit": 3513088
+  },
+  "usd": 0.2897,
+  "stop": "completed",
+  "scores": {
+    "train_001": {
+      "http": 200,
+      "score": 1,
+      "keys": [
+        "correct",
+        "notice",
+        "score"
+      ]
+    },
+    "train_002": {
+      "http": 200,
+      "score": 1,
+      "keys": [
+        "correct",
+        "notice",
+        "score"
+      ]
+    },
+    "train_003": {
+      "http": 200,
+      "score": 1,
+      "keys": [
+        "correct",
+        "notice",
+        "score"
+      ]
+    },
+    "train_004": {
+      "http": 200,
+      "score": 1,
+      "keys": [
+        "correct",
+        "notice",
+        "score"
+      ]
+    },
+    "train_005": {
+      "http": 200,
+      "score": 0.076923,
+      "keys": [
+        "correct",
+        "notice",
+        "score"
+      ]
+    }
+  },
+  "skillFiles": [
+    "SKILL.md"
+  ],
+  "at": "2026-12-07T06:21:32.737Z"
+}

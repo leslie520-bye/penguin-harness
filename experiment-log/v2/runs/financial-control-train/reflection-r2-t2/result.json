@@ -1,0 +1,77 @@
+{
+  "scenario": "financial-control-train",
+  "mode": "reflection",
+  "tag": "r2-t2",
+  "model": "deepseek-chat",
+  "turns": 69,
+  "usage": {
+    "in": 3922421,
+    "out": 23192,
+    "cacheHit": 3832832
+  },
+  "usd": 0.318,
+  "stop": "completed",
+  "scores": {
+    "train_001": {
+      "http": 200,
+      "score": 0.625,
+      "keys": [
+        "correct",
+        "notice",
+        "ok",
+        "scope",
+        "score",
+        "task_id"
+      ]
+    },
+    "train_002": {
+      "http": 500,
+      "score": null,
+      "keys": [
+        "error",
+        "message",
+        "notice",
+        "ok",
+        "scope"
+      ]
+    },
+    "train_003": {
+      "http": 500,
+      "score": null,
+      "keys": [
+        "error",
+        "message",
+        "notice",
+        "ok",
+        "scope"
+      ]
+    },
+    "train_004": {
+      "http": 500,
+      "score": null,
+      "keys": [
+        "error",
+        "message",
+        "notice",
+        "ok",
+        "scope"
+      ]
+    },
+    "train_005": {
+      "http": 500,
+      "score": null,
+      "keys": [
+        "error",
+        "message",
+        "notice",
+        "ok",
+        "scope"
+      ]
+    }
+  },
+  "skillFiles": [
+    "reference_notes.md",
+    "SKILL.md"
+  ],
+  "at": "2026-12-05T08:25:48.852Z"
+}

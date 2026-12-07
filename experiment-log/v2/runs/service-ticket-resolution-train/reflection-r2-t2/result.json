@@ -1,0 +1,54 @@
+{
+  "scenario": "service-ticket-resolution-train",
+  "mode": "reflection",
+  "tag": "r2-t2",
+  "model": "deepseek-chat",
+  "turns": 110,
+  "usage": {
+    "in": 6852045,
+    "out": 39537,
+    "cacheHit": 6782720
+  },
+  "usd": 0.537,
+  "stop": "max_turns",
+  "scores": {
+    "train_001": {
+      "http": 200,
+      "score": 1,
+      "keys": [
+        "correct",
+        "notice",
+        "ok",
+        "scope",
+        "score",
+        "task_id"
+      ]
+    },
+    "train_002": {
+      "http": 200,
+      "score": 1,
+      "keys": [
+        "correct",
+        "notice",
+        "ok",
+        "scope",
+        "score",
+        "task_id"
+      ]
+    },
+    "train_003": {
+      "http": 200,
+      "score": 0.588235,
+      "keys": [
+        "correct",
+        "notice",
+        "ok",
+        "scope",
+        "score",
+        "task_id"
+      ]
+    }
+  },
+  "skillFiles": [],
+  "at": "2026-12-05T08:26:49.797Z"
+}

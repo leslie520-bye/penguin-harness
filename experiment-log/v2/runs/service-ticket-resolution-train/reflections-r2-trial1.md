@@ -1,0 +1,6 @@
+- Aim for complete, verifiable answers rather than "mostly right": the mid-range scores (0.61–0.71) suggest partial credit from missing fields, edge cases, or formatting slips — re-read the task spec and self-check every required output element before submitting.
+- For multi-part tasks, explicitly enumerate each requested component and confirm each is present and correctly formatted; partial scores usually mean one sub-requirement was under-delivered.
+- Validate numeric/computed results with a quick sanity check (units, rounding, totals reconciling) since mid scores often stem from small computation or rounding errors rather than wrong approach.
+- When a task is ambiguous, state assumptions explicitly in the output so the grader can credit intent, and cover the most likely interpretation completely.
+- Use the full-score tasks as a template: identify what made those answers complete and well-structured, then apply the same rigor (clear structure, all parts addressed) to the harder ones.
+- Before finalizing, do a last-pass review against the task's literal wording to catch overlooked constraints (format, ordering, scope) that cost partial points.

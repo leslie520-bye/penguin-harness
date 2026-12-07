@@ -1,0 +1,6 @@
+- A single partial success followed by several unscored attempts suggests early attempts may have burned budget or stalled; front-load effort on understanding the task and required output format before producing work.
+- For any task type, confirm the expected deliverable shape early (what artifact, level of detail, units) and self-check against it before submitting.
+- Partial credit (0.375) implies some sub-requirements were met and others missed; decompose tasks into their likely graded components and explicitly cover each one.
+- Unscored/null results often mean no valid submission was produced; prioritize always returning a complete, well-formed answer rather than partial or exploratory output.
+- Establish a repeatable checklist per task class (read requirements, gather inputs, produce artifact, verify) so every attempt ends in a submittable result.
+- Avoid over-investing in one task at the expense of others; allocate effort so each task gets at least a complete first-pass attempt.

@@ -1,0 +1,6 @@
+- The near-zero on train_005 shows a systematic miss rather than a knowledge gap: when one task diverges from otherwise perfect scores, re-examine the assumed interpretation of the request before finalizing.
+- Pay attention to task-specific format, scope, and constraint cues that distinguish each item; do not carry over a template that worked on prior items without re-verifying it fits this item.
+- Before answering, restate the deliverable and success criteria in your own words and check each required element is present and in the expected form.
+- Treat partial-credit signal as a sign to re-audit edge cases (units, ordering, completeness, exclusions) rather than to tweak surface wording.
+- When a task admits multiple plausible readings, choose the one most consistent with the literal wording and stated constraints, and flag ambiguity only if unresolved.
+- Recheck a low-confidence answer against the original question once more before submission; the cost of one verification pass is small relative to an all-or-nothing loss.
