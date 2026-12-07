@@ -1,0 +1,6 @@
+- The 1.0 on train_005 shows this class of task is winnable; treat the low scores (not the high ones) as the signal, and diagnose why partial credit was lost before reattempting.
+- A score of exactly 1.0 with "no failures" reported elsewhere suggests partial-credit grading rewards completeness across sub-requirements; systematically enumerate every required component/sub-question and address each explicitly rather than nailing only the main ask.
+- Scores in the 0.28–0.59 range indicate substantial portions of the expected deliverable were missing or misdirected; before submitting, re-read the prompt and verify that format, units, ordering, and scope match what was asked.
+- For tasks that scored ~0.8, the gap is likely a small set of missed constraints; do a final constraint-checklist pass (explicit asks, edge cases, stated assumptions) after the main draft is complete.
+- Give the least-scoring attempt proportionally more effort and verification; don't let a confident draft on one task crowd out coverage of the others.
+- Keep each answer traceable to the prompt's stated requirements, and flag any assumptions you make so partial-credit criteria are more likely to be met.

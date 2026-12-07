@@ -1,0 +1,6 @@
+- The matrix shows almost all tasks unscored (null), not failed — so the binding constraint is producing a complete, submittable attempt for every task, not fixing wrong answers. Prioritize finishing all deliverables over polishing any one.
+- For each task, first restate the requested output format and explicit success criteria, then build to that spec; unverifiable or freeform answers risk going unscored.
+- Reserve time budget explicitly across tasks so no task is left null; if a task is hard, submit a best-effort complete answer rather than abandoning it.
+- Make answers concrete and checkable (named entities, numbers, steps) so scoring can register a pass, and self-check each deliverable against the task statement before submitting.
+- Don't over-invest in the one task already scored; treat unscored tasks as the priority queue and triage by effort-to-complete.
+- When requirements are ambiguous, choose the interpretation that yields a specific, testable deliverable rather than a hedged or partial one.

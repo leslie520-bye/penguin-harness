@@ -1,0 +1,30 @@
+{
+  "scenario": "service-ticket-resolution-train",
+  "mode": "skill",
+  "tag": "r3-h1",
+  "model": "deepseek-chat",
+  "turns": 110,
+  "usage": {
+    "in": 8981638,
+    "out": 113446,
+    "cacheHit": 8928000
+  },
+  "usd": 0.7642,
+  "stop": "max_turns",
+  "scores": {
+    "train_001": {
+      "http": 200,
+      "score": 1,
+      "keys": [
+        "correct",
+        "notice",
+        "ok",
+        "scope",
+        "score",
+        "task_id"
+      ]
+    }
+  },
+  "skillFiles": [],
+  "at": "2026-12-07T09:56:32.765Z"
+}

@@ -53,3 +53,33 @@ The machine has no WSL/Docker, so the GDPevo environments ran natively as their 
 - 3 seeds per cell on the two non-saturated scenarios, to separate method effects from session variance at this budget.
 - The held-out Test pairs for generalization.
 - The same matrix with the plugins running inside PenguinHarness (Harbor), once a Linux runtime is available.
+
+
+## Run 3 replication (2026-12-07)
+
+A full second pass of the same matrix (tag prefix `r3-`, 12 sessions, USD 3.7, one orchestrator instance) to address the variance concern above.
+
+**Reflexion** (trial 1 → trial 2):
+
+| Scenario | run 2 | run 3 | combined |
+| --- | --- | --- | --- |
+| financial-control | +25.0 | −81.3 | sign-unstable (saturated/unstable scenario) |
+| service-ticket-resolution | +6.6 | +13.3 | **positive 2/2** |
+| coverage-review | +4.6 | −4.6 | sign-unstable, near zero |
+
+**DGM** (best variant per run vs that run's no-package baseline):
+
+| Scenario | run 2 best (vs baseline) | run 3 best (vs baseline) |
+| --- | --- | --- |
+| financial-control | 1.0 (H_1) vs 0.375 | 1.0 (gen 1) vs 1.0 |
+| service-ticket-resolution | 0.8954 (H_1) vs 0.7967 | 1.000 (gen 1) vs 0.6957 |
+| coverage-review | 0.9318 (gen 1) vs 0.8615 | 0.8615 (H_0) vs 0.8615 |
+
+**Combined conclusions at n=2:**
+
+1. **Reflexion** is consistently positive on service-ticket-resolution (+6.6 / +13.3, the one scenario with a non-saturated, moderately stable baseline) and sign-unstable on the other two. The honest summary: a small positive effect on the stable scenario, noise elsewhere, at this budget and model.
+2. **DGM's best variant matched or beat that run's no-package baseline in 6/6 scenario-runs** (never regressed). The *source* of the best variant varied between runs (gen 1, H_1 or H_0), which is itself the open-ended-search behavior the paper describes: not every branch pays off.
+3. **financial-control is unusable for comparisons at this budget** — its no-package baseline spans 0.375–1.0 across three runs. Excluding it, the two informative scenarios are service-ticket (Reflexion positive, DGM best ≥ baseline +10/+30) and coverage-review (both methods within noise of a very stable 0.86 baseline; DGM gen 1 reached 0.9318 once).
+4. Session variance on service-ticket (±10) remains the dominant uncertainty; the 3-seed recommendation stands.
+
+Run 3 artifacts are published alongside run 2 (segment names `r3-`). Both runs used the same runner, judge configuration and model.

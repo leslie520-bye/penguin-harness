@@ -1,0 +1,6 @@
+- Four near-perfect scores show the general approach is sound; keep the same structure and conventions that worked on train_001–004 while focusing effort on the remaining weak spot.
+- On train_005 the partial credit (0.31) suggests a subtask was missed or misread rather than a wrong style—before finishing, re-read the prompt and enumerate every explicit deliverable/condition, then verify each is satisfied.
+- When a task has multiple parts, check them off one by one with a self-review pass; partial credit usually comes from one unaddressed requirement, not from many small errors.
+- Watch for implicit constraints (units, formats, required sections, edge cases) that differ from prior tasks; don't assume the familiar pattern carries over.
+- If output is free-form or evaluated by rubric, make the key answers/values explicit and easy to locate rather than buried in prose.
+- Keep the same careful verification routine across all tasks so improvements on the hard case don't regress the simpler ones.

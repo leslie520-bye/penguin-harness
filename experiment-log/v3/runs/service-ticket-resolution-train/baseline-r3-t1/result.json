@@ -1,0 +1,78 @@
+{
+  "scenario": "service-ticket-resolution-train",
+  "mode": "baseline",
+  "tag": "r3-t1",
+  "model": "deepseek-chat",
+  "turns": 103,
+  "usage": {
+    "in": 9772117,
+    "out": 85026,
+    "cacheHit": 9695232
+  },
+  "usd": 0.793,
+  "stop": "completed",
+  "scores": {
+    "train_001": {
+      "http": 200,
+      "score": 0.8125,
+      "keys": [
+        "correct",
+        "notice",
+        "ok",
+        "scope",
+        "score",
+        "task_id"
+      ]
+    },
+    "train_002": {
+      "http": 200,
+      "score": 0.8,
+      "keys": [
+        "correct",
+        "notice",
+        "ok",
+        "scope",
+        "score",
+        "task_id"
+      ]
+    },
+    "train_003": {
+      "http": 200,
+      "score": 0.588235,
+      "keys": [
+        "correct",
+        "notice",
+        "ok",
+        "scope",
+        "score",
+        "task_id"
+      ]
+    },
+    "train_004": {
+      "http": 200,
+      "score": 0.277778,
+      "keys": [
+        "correct",
+        "notice",
+        "ok",
+        "scope",
+        "score",
+        "task_id"
+      ]
+    },
+    "train_005": {
+      "http": 200,
+      "score": 1,
+      "keys": [
+        "correct",
+        "notice",
+        "ok",
+        "scope",
+        "score",
+        "task_id"
+      ]
+    }
+  },
+  "skillFiles": [],
+  "at": "2026-12-07T06:56:29.778Z"
+}

@@ -1,0 +1,84 @@
+{
+  "scenario": "financial-control-train",
+  "mode": "skill",
+  "tag": "r3-h1",
+  "model": "deepseek-chat",
+  "turns": 110,
+  "usage": {
+    "in": 8438273,
+    "out": 46065,
+    "cacheHit": 8350848
+  },
+  "usd": 0.6588,
+  "stop": "max_turns",
+  "scores": {
+    "train_001": {
+      "http": 200,
+      "score": 1,
+      "keys": [
+        "correct",
+        "notice",
+        "ok",
+        "scope",
+        "score",
+        "task_id"
+      ]
+    },
+    "train_002": {
+      "http": 500,
+      "score": null,
+      "keys": [
+        "error",
+        "message",
+        "notice",
+        "ok",
+        "scope"
+      ]
+    },
+    "train_003": {
+      "http": 500,
+      "score": null,
+      "keys": [
+        "error",
+        "message",
+        "notice",
+        "ok",
+        "scope"
+      ]
+    },
+    "train_004": {
+      "http": 500,
+      "score": null,
+      "keys": [
+        "error",
+        "message",
+        "notice",
+        "ok",
+        "scope"
+      ]
+    },
+    "train_005": {
+      "http": 500,
+      "score": null,
+      "keys": [
+        "error",
+        "message",
+        "notice",
+        "ok",
+        "scope"
+      ]
+    }
+  },
+  "skillFiles": [
+    "answer_evals.generic.json",
+    "build_answers.py",
+    "claim_close.py",
+    "fetch.py",
+    "prepaid_close.py",
+    "SKILL.md",
+    "train003_calc.py",
+    "vendor_risk.py",
+    "_tmp.json"
+  ],
+  "at": "2026-12-07T09:54:35.478Z"
+}
